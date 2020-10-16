@@ -25,40 +25,41 @@ En effet, en termes d’expérience utilisateur, cette approche d’annotation r
 Pour faire une comparaison, c’est comme lorsque vous conduisez sur une route avec de multiples sorties, mais sans aucune pancarte. Les pancartes ne sont affichées qu’une fois qu’il a quitté la route initiale. 
 
 On comprend que ce défaut ne soit pas très gênant dans le cas d'interprétation de paroles d’une chanson : l’auteur est un autre fan et l’intention est de révéler le sens du texte (l’origine, l’intention de l’auteur, la référence et la signification).  Mais il l’est dans beaucoup de cas quand l’intention justement n’est pas homogène et implicite. 
-Le journaliste Wiedeman raconte ainsi : “After reading one such article, on Business Insider, I told Lehman and Zechory that I found the experience nerve-racking: What would I miss if I didn’t click on every single annotation? “The stress is real.” 
+> Le journaliste Wiedeman raconte ainsi : “After reading one such article, on Business Insider, I told Lehman and Zechory that I found the experience nerve-racking: What would I miss if I didn’t click on every single annotation? “The stress is real.” 
 
 A l’inverse, quand l’hyperlien est édité par le webmaster, l’intention est généralement beaucoup plus claire, explicitée dans le texte même qu’il a rédigé. Exemple : “Vous pouvez acheter ce produit ici.” 
-> DisMoi est conçu pour éviter cet écueil : L’utilisateur qui reçoit une notification sait qui s'adresse à lui et souvent l’intention est visible dès l’aperçu de la notification. 
-L’annotation de page est secondaire.  Le besoin se faisant ressentir, Genius et Hypothesis permettent d'annoter des pages entières. Mais d’une part cela reste une fonction secondaire. Et d’autre part, ces annotations ne disent rien non plus de leur auteur et de leur intention.
-> Sur DisMoi, la page est le lieu principal où les commentaires, conseils et informations sont épinglés.
 
-Analyse plus détaillée de la fonction d’annotation 
+_- DisMoi est conçu pour éviter cet écueil : L’utilisateur qui reçoit une notification sait qui s'adresse à lui et souvent l’intention est visible dès l’aperçu de la notification. _
+_L’annotation de page est secondaire.  Le besoin se faisant ressentir, Genius et Hypothesis permettent d'annoter des pages entières. Mais d’une part cela reste une fonction secondaire. Et d’autre part, ces annotations ne disent rien non plus de leur auteur et de leur intention._
+_- Sur DisMoi, la page est le lieu principal où les commentaires, conseils et informations sont épinglés._
+
+# Analyse plus détaillée de la fonction d’annotation 
 
 Quelques remarques si on essaie de se situer par rapport à l’expérience de Genius et celle actuelle de Hypothesis.
 
-I. **Annotation = Super comment feature** 
+## I. **Annotation = Super comment feature** 
 A première vue, l'annotation est une super fonction de commentaire : elle permet :
 1.de contextualiser son commentaire sur un mot ou une phrase, une image, un bout de de vidéo... 
 2. de se libérer du contrôle du webmaster.
 
-II. **Annotation = Open hypertext feature** 
+## II. **Annotation = Open hypertext feature** 
 Le web est basé sur les liens hypertextes. Ces liens sortants sont édités par le webmaster (media, e-commerce...) et les personnes qu'il autorise à le faire (wikipedia, facebook...). Ces liens sont visibles de tous les visiteurs par défaut. 
 Genius, Web annotator et d'autres proposent d'ouvrir à *tout internaute* la capacité de faire de faire liens sortants, sans l'autorisation du webmaster, en les publiant de manière publique ou en privé dans un groupe plus restreint. 
 Ici on n’est plus dans la fonction améliorée, mais dans le changement de paradigme du web. 
 
-III. *... but not visible by default because not encored* 
+## III. *... but not visible by default because not encored* 
 Cependant, édités par qui veut, ces super-commentaires et ces hyperliens libres ne sont pas visibles de tous les internautes qui visitent la page ; contrairement donc aux commentaires et liens sont "édités" par le webmaster.
 En effet, la fonction d’édition et lecture d’annotation n'est pas (encore) une fonction par défaut comprise dans les navigateurs malgré la standardisation en cours impulsée par le W3C. 
 
-IV. *Interpretation value proposition* : understand what is it about *
+## IV. *Interpretation value proposition* : understand what is it about *
 Pour Genius et Web annotator, la proposition de valeur “interpréter” semble être celle qui a eu le plus de succès : C'est sur ce champ de l'interprétation, celle des paroles de rap et de la littérature, qu'a fait florès Genius. 
 Il s’agit d’élucider le sens de chaque mot…. d’un texte terminé ; il ne s’agit pas ici de rebondir sur un mot, un texte pour l’affiner, le compléter, le remettre en question. 
 
-IV. *”Know more about everything value proposition”* 
+## IV. *”Know more about everything value proposition”* 
 Genius a tenté d’étendre son champ d’action (fonctionnel) à l’ensemble du web. Après tout, il n’y a pas que le rap qui a besoin d’interprétation, il y a toute forme de contenu et communication. De plus, annoter ce n’est pas seulement interpréter, c’est la possibilité d’en savoir plus sur tout contenu web et le de relier à toute ressource. 
 Son défi était alors le suivant : la fonction d'annotation doit convaincre l'internaute lecteur potentiel, ou le webmaster, de télécharger le plug-in d'annotation pour pouvoir approfondir et discuter immédiatement tout ce qu'il lit, tout ce qu’il regarde. 
 
-V. **Annotation = Free hyperlink... but without author nor destination !**
+## V. **Annotation = Free hyperlink... but without author nor destination !**
 Le journaliste Wiedeman touche du doigt un gros inconvénient de l’annotation en générale lorsqu’il raconte : “After reading one such article, on Business Insider, I told Lehman and Zechory that I found the experience nerve-racking: What would I miss if I didn’t click on every single annotation? “The stress is real.” 
 En effet, l’annotation ne dit rien de son auteur ni de son intention (compléter, interpréter, contredire, questionner, fournir une source supplémentaire, etc.) tant que le lecteur n’a pas cliqué dessus. 
 A l’inverse, l’hyperlien est édité par le webmaster et l’intention est souvent beaucoup plus claire, puisqu’elle est souvent explicité dans le texte lui même. Exemple : Acheter ici. 
@@ -67,14 +68,14 @@ Et on devine que ce défaut est bien moins sensible dans le cas d'interprétatio
 
 DisMoi essaie d'éviter ce défaut : on sait qui parle et l’intention est au centre du design (enfin peut-être pas assez...). 
 
-VI. *Page annotation is secondary*
+## VI. *Page annotation is secondary*
 Incidemment, Genius et d’autres outils proposent d'annoter des pages entières, comme Dismoi.
 Mais dans ces outils d’un part c'est toujours une feature secondaire. D’autre part, elle ne dit rien non plus de son auteur et de son intention.
 
-VII. *Resource link is a core feature* : 
+## VII. *Resource link is a core feature* : 
 Beaucoup de contributions proposent dans l'annotation un lien hypertexte vers une ressource. 
 
-VIII. *In the web structure, Reflexion is invisible*
+## VIII. *In the web structure, Reflexion is invisible*
 Lorsque vous visitez une page web, vous n’avez pas connaissance des liens entrants ou des discussion de Réseaux sociaux qui parlent de cette page. En ce sens, le web est structurellement apocritique et solitaire. 
 
 Pour faire une comparaison, c'est comme si dans la vie réelle, vous ne pouviez pas discuter avec d'autres gens dans la rue,  dans les magasins, dans les couleurs de l'administration, dans les salles d'attente, devant les hall, dans le bus (non plus d'ailleurs avec avec les gens qui vous rendent des services comme chauffeur uber, livreur déliveroo mais ce n'est pas le sujet ici)
