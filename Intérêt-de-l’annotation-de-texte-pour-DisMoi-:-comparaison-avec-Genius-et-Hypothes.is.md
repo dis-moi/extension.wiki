@@ -1,5 +1,5 @@
 ### Web annotation value analysis for Dismoi : Comparison with Genius and Hypothesis 
-![logo genius](https://t2.genius.com/unsafe/220x221/https%3A%2F%2Fimages.rapgenius.com%2F716fe1fbbf4817447e21dd2f9aca0354.999x1000x1.png)
+![logo genius](https://t2.genius.com/unsafe/220x221/https%3A%2F%2Fimages.rapgenius.com%2F716fe1fbbf4817447e21dd2f9aca0354.999x1000x1.png)![logo hypothesis](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Hypothes.is_logo.jpg/150px-Hypothes.is_logo.jpg)
 
 [Hypothes.is](https://web.hypothes.is/) aujourd’hui et [Genius](https://en.wikipedia.org/wiki/Genius_(website)#Re-launch_as_%22Genius%22_and_expanded_funding) précédemment sont les deux solutions les plus proches du projet DisMoi. Hypothes.is a pour ambition d’annoter tout connaissance du web, Genius avait celle d’["Annoter le monde"](https://nymag.com/intelligencer/2014/12/genius-minus-the-rap.html?gtm=bottom&gtm=bottom) avant de revenir dans son domaine initial : l’annotation de chansons.
  
