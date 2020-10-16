@@ -1,4 +1,3 @@
-# Intérêt de l’annotation de texte pour DisMoi : comparaison avec Genius et Hypothes.is
 ### Web annotation value analysis for Dismoi : Comparison with Genius and Hypothesis
 
 Hypothes.is aujourd’hui et Genius précédemment sont les deux solutions les plus proches du projet DisMoi. Hypothes.is a pour ambition d’annoter tout connaissance du web, Genius avait celle d’ ”annoter le monde” avant de revenir dans son domaine initial : l’annotation de chansons. 
