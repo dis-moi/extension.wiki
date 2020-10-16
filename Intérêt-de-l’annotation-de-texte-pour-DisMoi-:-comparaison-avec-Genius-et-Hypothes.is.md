@@ -18,9 +18,9 @@ De fait, ils reposent sur les principes fonctionnels sont les suivants :
 * Le contenu de l’annotation est visible au clic. 
 Or, les principes fonctionnels associés à cet usage d'interprétation ne sont pas adaptables à d’autres usages plus grand public comme le conseil d’achat, le fact checking, la prévention contre un risque d’arnaque, la partage d’un article sur le même sujet, le partage d’une expérience, etc.
 
-En effet, en termes d’expérience utilisateur, cette approche d’annotation rencontre au moins deux impasses :
+En effet, en termes d’expérience utilisateur, cette approche d’annotation rencontre au moins deux limites :
 
-1. **L’annotation ne dit rien ni de son auteur ni de son intention** (compléter, interpréter, contredire, questionner, fournir une source supplémentaire, etc.) **tant que le lecteur n’a pas cliqué dessus**. 
+### **1ère limite et même impasse : L’annotation ne dit rien ni de son auteur ni de son intention** (compléter, interpréter, contredire, questionner, fournir une source supplémentaire, etc.) **tant que le lecteur n’a pas cliqué dessus**. 
 
 Pour faire une comparaison, c’est comme lorsque vous conduisez sur une route avec de multiples sorties, mais sans aucune pancarte. Les pancartes ne sont affichées qu’une fois qu’il a quitté la route initiale. 
 
@@ -31,7 +31,7 @@ A l’inverse, quand l’hyperlien est édité par le webmaster, l’intention e
 
 _- DisMoi est conçu pour éviter cet écueil : L’utilisateur qui reçoit une notification sait qui s'adresse à lui et souvent l’intention est visible dès l’aperçu de la notification. _
 
-2. L’annotation de page est secondaire.  
+### **2ème limite : L’annotation de page est secondaire.**  
 Le besoin se faisant ressentir, Genius et Hypothesis permettent d'annoter des pages entières. Mais d’une part cela reste une fonction secondaire. Et d’autre part, ces annotations ne disent rien non plus de leur auteur et de leur intention.
 _- Sur DisMoi, la page est le lieu principal où les commentaires, conseils et informations sont épinglés._
 
