@@ -2,15 +2,15 @@
 
 [Hypothes.is](https://web.hypothes.is/) aujourd’hui et [Genius](https://en.wikipedia.org/wiki/Genius_(website)#Re-launch_as_%22Genius%22_and_expanded_funding) précédemment sont les deux solutions les plus proches du projet DisMoi. Hypothes.is a pour ambition d’annoter tout connaissance du web, Genius avait celle d’["Annoter le monde"](https://nymag.com/intelligencer/2014/12/genius-minus-the-rap.html?gtm=bottom&gtm=bottom) avant de revenir dans son domaine initial : l’annotation de chansons.
  
-Tout internaute peut annoter un contenu du web, sans l'autorisation du webmaster, de manière publique à tous les autres internautes utilisant la même application, ou en privé dans un groupe plus restreint. 
+Sur ces outils comme sur DisMoi, tout internaute peut annoter un contenu du web, sans l'autorisation du webmaster, de manière publique à tous les autres internautes utilisant la même application, ou en privé dans un groupe plus restreint. 
 
 En théorie, nous ne sommes pas donc pas dans une simple amélioration, mais dans le changement de paradigme du web : le webmaster n’a plus la maîtrise des commentaires publiés sur son propre site web. 
 
-L’annotation est un rêve de Silicon Valley depuis l’invention du premier navigateur web. Mais jusqu’à aujourd’hui, elle n’a pas été capable de produire une solution adaptée, comparable par exemple avec ce qu’a fait Wikipédia avec l’encyclopédie crowdsourcée. 
+L’annotation est en effet un rêve de Silicon Valley depuis l’invention du premier navigateur web. Mais jusqu’à aujourd’hui, elle n’a pas été capable de produire une solution adaptée, comparable par exemple avec ce qu’a fait Wikipédia avec l’encyclopédie crowdsourcée. 
 
 Malgré des volontés et des efforts parfois colossaux pour généraliser l’annotation et ainsi réaliser la vision des fondateurs du web sur l’annotation, les multiples projets d’annotation n’ont pas réussi à l’étendre au-delà de domaines spécifiques, comme la recherche collaborative et l’interprétation de chansons.
 
-La raison nous semble assez aisément explicable. Hypothes.is, Genius et bien d’autres ont été conçus et développés pour **des usages de type interprétation**. Leur finalité est d’élucider le sens de chaque mot d’un texte terminé ; il ne s’agit pas ici de rebondir sur le même sujet, ni de proposer un complément, une alternative ou une remise en question, encore moins de prévenir contre un risque.  
+**La raison **nous semble assez aisément explicable : Hypothes.is, Genius et bien d’autres ont été conçus et développés pour **des usages de type interprétation**. Leur finalité est d’élucider le sens de chaque mot d’un texte terminé ; il ne s’agit pas ici de rebondir sur le même sujet, ni de proposer un complément, une alternative ou une remise en question, encore moins de prévenir contre un risque.  
 
 De fait, ils reposent sur les principes fonctionnels sont les suivants :
 * L’annotation porte sur un morceau de contenu : un mot, une phrase, une image, un extrait de vidéo. 
