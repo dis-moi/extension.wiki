@@ -25,12 +25,14 @@ En effet, en termes d’expérience utilisateur, cette approche d’annotation r
 Pour faire une comparaison, c’est comme lorsque vous conduisez sur une route avec de multiples sorties, mais sans aucune pancarte. Les pancartes ne sont affichées qu’une fois qu’il a quitté la route initiale. 
 
 On comprend que ce défaut ne soit pas très gênant dans le cas d'interprétation de paroles d’une chanson : l’auteur est un autre fan et l’intention est de révéler le sens du texte (l’origine, l’intention de l’auteur, la référence et la signification).  Mais il l’est dans beaucoup de cas quand l’intention justement n’est pas homogène et implicite. 
-> Le journaliste Wiedeman raconte ainsi : “After reading one such article, on Business Insider, I told Lehman and Zechory that I found the experience nerve-racking: What would I miss if I didn’t click on every single annotation? “The stress is real.” 
+> [Le journaliste Wiedeman raconte ainsi](http://nymag.com/intelligencer/2014/12/genius-minus-the-rap.html?gtm=bottom&gtm=bottom) : “After reading one such article, on Business Insider, I told Lehman and Zechory that I found the experience nerve-racking: What would I miss if I didn’t click on every single annotation? “The stress is real.” 
 
-A l’inverse, quand l’hyperlien est édité par le webmaster, l’intention est généralement beaucoup plus claire, explicitée dans le texte même qu’il a rédigé. Exemple : “Vous pouvez acheter ce produit ici.” 
+A l’inverse, quand l’hyperlien est édité par le webmaster, l’intention est généralement beaucoup plus claire, explicitée dans le texte même qu’il a rédigé. Exemple : “[acheter ce produit ici.](http://un-lien-commercial.com)” 
 
 _- DisMoi est conçu pour éviter cet écueil : L’utilisateur qui reçoit une notification sait qui s'adresse à lui et souvent l’intention est visible dès l’aperçu de la notification. _
-_L’annotation de page est secondaire.  Le besoin se faisant ressentir, Genius et Hypothesis permettent d'annoter des pages entières. Mais d’une part cela reste une fonction secondaire. Et d’autre part, ces annotations ne disent rien non plus de leur auteur et de leur intention._
+
+2. L’annotation de page est secondaire.  
+Le besoin se faisant ressentir, Genius et Hypothesis permettent d'annoter des pages entières. Mais d’une part cela reste une fonction secondaire. Et d’autre part, ces annotations ne disent rien non plus de leur auteur et de leur intention.
 _- Sur DisMoi, la page est le lieu principal où les commentaires, conseils et informations sont épinglés._
 
 # Analyse plus détaillée de la fonction d’annotation 
