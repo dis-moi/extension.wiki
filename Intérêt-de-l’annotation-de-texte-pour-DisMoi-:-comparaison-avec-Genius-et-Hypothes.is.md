@@ -5,17 +5,25 @@
 Tout internaute peut annoter un contenu du web, sans l'autorisation du webmaster, de manière publique à tous les autres internautes utilisant la même application, ou en privé dans un groupe plus restreint. 
 
 En théorie, nous ne sommes pas donc pas dans une simple amélioration, mais dans le changement de paradigme du web : le webmaster n’a plus la maîtrise des commentaires publiés sur son propre site web. 
+
 L’annotation est un rêve de Silicon Valley depuis l’invention du premier navigateur web. Mais jusqu’à aujourd’hui, elle n’a pas été capable de produire une solution adaptée, comparable par exemple avec ce qu’a fait Wikipédia avec l’encyclopédie crowdsourcée. 
+
 Malgré des volontés et des efforts parfois colossaux pour généraliser l’annotation et ainsi réaliser la vision des fondateurs du web sur l’annotation, les multiples projets d’annotation n’ont pas réussi à l’étendre au-delà de domaines spécifiques, comme la recherche collaborative et l’interprétation de chansons.
-La raison nous semble assez aisément explicable. Hypothes.is, Genius et bien d’autres ont été conçus et développés pour des usages de type interprétation. Leur finalité est d’élucider le sens de chaque mot d’un texte terminé ; il ne s’agit pas ici de rebondir sur le même sujet, ni de proposer un complément, une alternative ou une remise en question, encore moins de prévenir contre un risque.  
+
+La raison nous semble assez aisément explicable. Hypothes.is, Genius et bien d’autres ont été conçus et développés pour **des usages de type interprétation**. Leur finalité est d’élucider le sens de chaque mot d’un texte terminé ; il ne s’agit pas ici de rebondir sur le même sujet, ni de proposer un complément, une alternative ou une remise en question, encore moins de prévenir contre un risque.  
+
 De fait, ils reposent sur les principes fonctionnels sont les suivants :
-L’annotation porte sur un morceau de contenu : un mot, une phrase, une image, un extrait de vidéo. 
-En ce sens elle ressemble fortement à une fonction ouverte d’ajout d’hyperlien, ouverte car en dehors du contrôle du webmaster. (Néanmoins, la différence de l’annotation avec l’hyperlien est qu’elle permet d’ajouter un texte et non seulement un lien sortant).
-Le contenu de l’annotation est visible au clic. 
+* L’annotation porte sur un morceau de contenu : un mot, une phrase, une image, un extrait de vidéo. 
+* En ce sens elle ressemble fortement à une fonction ouverte d’ajout d’hyperlien, ouverte car en dehors du contrôle du webmaster. (Néanmoins, la différence de l’annotation avec l’hyperlien est qu’elle permet d’ajouter un texte et non seulement un lien sortant).
+* Le contenu de l’annotation est visible au clic. 
 Or, les principes fonctionnels associés à cet usage d'interprétation ne sont pas adaptables à d’autres usages plus grand public comme le conseil d’achat, le fact checking, la prévention contre un risque d’arnaque, la partage d’un article sur le même sujet, le partage d’une expérience, etc.
+
 En effet, en termes d’expérience utilisateur, cette approche d’annotation rencontre au moins deux impasses :
-L’annotation ne dit rien ni de son auteur ni de son intention (compléter, interpréter, contredire, questionner, fournir une source supplémentaire, etc.) tant que le lecteur n’a pas cliqué dessus. 
+
+1. **L’annotation ne dit rien ni de son auteur ni de son intention** (compléter, interpréter, contredire, questionner, fournir une source supplémentaire, etc.) **tant que le lecteur n’a pas cliqué dessus**. 
+
 Pour faire une comparaison, c’est comme lorsque vous conduisez sur une route avec de multiples sorties, mais sans aucune pancarte. Les pancartes ne sont affichées qu’une fois qu’il a quitté la route initiale. 
+
 On comprend que ce défaut ne soit pas très gênant dans le cas d'interprétation de paroles d’une chanson : l’auteur est un autre fan et l’intention est de révéler le sens du texte (l’origine, l’intention de l’auteur, la référence et la signification).  Mais il l’est dans beaucoup de cas quand l’intention justement n’est pas homogène et implicite. 
 Le journaliste Wiedeman raconte ainsi : “After reading one such article, on Business Insider, I told Lehman and Zechory that I found the experience nerve-racking: What would I miss if I didn’t click on every single annotation? “The stress is real.” 
 
