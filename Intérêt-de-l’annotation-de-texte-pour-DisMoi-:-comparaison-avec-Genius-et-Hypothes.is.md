@@ -82,4 +82,4 @@ Beaucoup de contributions proposent dans l'annotation un lien hypertexte vers un
 ## VIII. *In the web structure, Reflexion is invisible*
 Lorsque vous visitez une page web, vous n’avez pas connaissance des liens entrants ou des discussion de Réseaux sociaux qui parlent de cette page. En ce sens, le web est structurellement apocritique et solitaire. 
 
-C'est comme si dans la vie réelle, vous ne pouviez pas discuter avec d'autres gens dans la rue, dans les magasins, `où je vois dans les rayons ;-)` ni dans les couloirs de l'administration, devant les hall, etc., mais uniquement dans des lieux définis, comme des cafés ou des bars. 
+C'est comme si dans la vie réelle, vous ne pouviez pas discuter avec d'autres gens dans la rue, dans les magasins, `(où je te vois dans les rayons)` ni dans les couloirs de l'administration, devant les hall, etc., mais uniquement dans des lieux définis, comme des cafés ou des bars. 
