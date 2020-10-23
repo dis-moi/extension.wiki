@@ -13,15 +13,15 @@ Malgré des volontés et des efforts parfois colossaux pour généraliser l’an
 
 **La raison **nous semble assez aisément explicable : Hypothes.is, Genius et bien d’autres ont été conçus et développés pour **des usages de type interprétation**. Leur finalité est d’élucider le sens de chaque mot d’un texte terminé ; il ne s’agit pas ici de rebondir sur le même sujet, ni de proposer un complément, une alternative ou une remise en question, encore moins de prévenir contre un risque.  
 
-De fait, ils reposent sur les principes fonctionnels suivants :
+En effet, ils reposent sur les principes fonctionnels suivants :
 * L’annotation porte sur un morceau de contenu (un mot, une phrase, une image, un extrait de vidéo). 
 * En ce sens elle ressemble fortement à une fonction ouverte d’ajout d’hyperlien, ouverte car en dehors du contrôle du webmaster. (Néanmoins, la différence de l’annotation avec l’hyperlien est qu’elle permet d’ajouter un texte et non seulement un lien sortant).
 * Le contenu de l’annotation est visible au clic. 
-Or, les principes fonctionnels associés à cet usage d'interprétation ne sont pas adaptables à d’autres usages plus grand public comme le conseil d’achat, le fact-checking, la prévention contre un risque d’arnaque, la partage d’un article sur le même sujet, le partage d’une expérience, etc.
+Or, les principes fonctionnels associés à cet usage d'interprétation ne sont **pas adaptables à d’autres usages plus grand public** comme le conseil d’achat, le fact-checking, la prévention contre un risque d’arnaque, la partage d’un article sur le même sujet, le partage d’une expérience, etc.
 
-En effet, en termes d’expérience utilisateur, cette approche d’annotation rencontre au moins deux limites que nous pensons dépasser avec DisMoi:
+**Pour un usage grand public**, cette approche d’annotation rencontre au moins une raison que DisMoi tente aujourd'hui de contourner :
 
-### **1ère limite et même impasse : L’annotation ne dit rien ni de son auteur ni de son intention** (compléter, interpréter, contredire, questionner, fournir une source supplémentaire, etc.) **tant que le lecteur n’a pas cliqué dessus**. 
+**L’annotation ne dit rien ni de son auteur ni de son intention** (compléter, interpréter, contredire, questionner, fournir une source supplémentaire, etc.) **tant que le lecteur n’a pas cliqué dessus**. 
 
 Pour faire une comparaison, c’est comme si vous conduisiez sur une route avec de multiples sorties, mais sans aucune pancarte. De même que l'annotation n'est affichée qu'après le clic, la pancarte ne serait affichée qu'après que vous vous soyez engagé dans une sortie !
 
@@ -30,9 +30,8 @@ On comprend que ce défaut ne soit pas très gênant dans le cas d'interprétati
 
 A l’inverse, quand l’hyperlien est édité par le webmaster, l’intention est généralement beaucoup plus claire, explicitée dans le texte même qu’il a rédigé. Exemple : “[acheter ce produit ici.](http://un-lien-commercial.com)” 
 
-_DisMoi est conçu pour éviter cet écueil : L’utilisateur qui reçoit une notification sait qui s'adresse à lui et souvent l’intention est visible dès l’aperçu de la notification. _
+_DisMoi a été conçu de façon à éviter cet écueil : L’utilisateur qui reçoit une notification sait qui s'adresse à lui et souvent l’intention est visible dès l’aperçu de la notification. _
 
-### **2ème limite : L’annotation de page est secondaire.**  
 Le besoin se faisant ressentir, Genius et Hypothesis permettent d'annoter des pages entières. Mais d’une part cela reste une fonction secondaire. Et d’autre part, ces annotations ne disent rien non plus de leur auteur et de leur intention.
 
 _Sur DisMoi, la page est le lieu principal où les commentaires, conseils et informations sont épinglés._
