@@ -23,7 +23,7 @@ En effet, en termes d’expérience utilisateur, cette approche d’annotation r
 
 ### **1ère limite et même impasse : L’annotation ne dit rien ni de son auteur ni de son intention** (compléter, interpréter, contredire, questionner, fournir une source supplémentaire, etc.) **tant que le lecteur n’a pas cliqué dessus**. 
 
-Pour faire une comparaison, c’est comme lorsque vous conduisez sur une route avec de multiples sorties, mais sans aucune pancarte. Les pancartes ne sont affichées qu’une fois qu’il a quitté la route initiale. 
+Pour faire une comparaison, c’est comme si vous conduisiez sur une route avec de multiples sorties, mais sans aucune pancarte. Les pancartes ne seraient affichées qu’une fois que vous vous êtes engagé dans une sortie !
 
 On comprend que ce défaut ne soit pas très gênant dans le cas d'interprétation de paroles d’une chanson : l’auteur est un autre fan et l’intention est de révéler le sens du texte (l’origine, l’intention de l’auteur, la référence et la signification).  Mais il l’est dans beaucoup de cas quand l’intention justement n’est pas homogène et implicite. 
 > [Le journaliste Wiedeman raconte ainsi](http://nymag.com/intelligencer/2014/12/genius-minus-the-rap.html?gtm=bottom&gtm=bottom) : “After reading one such article, on Business Insider, I told Lehman and Zechory that I found the experience nerve-racking: What would I miss if I didn’t click on every single annotation? “The stress is real.” 
@@ -82,5 +82,4 @@ Beaucoup de contributions proposent dans l'annotation un lien hypertexte vers un
 ## VIII. *In the web structure, Reflexion is invisible*
 Lorsque vous visitez une page web, vous n’avez pas connaissance des liens entrants ou des discussion de Réseaux sociaux qui parlent de cette page. En ce sens, le web est structurellement apocritique et solitaire. 
 
-Pour faire une comparaison, c'est comme si dans la vie réelle, vous ne pouviez pas discuter avec d'autres gens dans la rue,  dans les magasins, dans les couloirs de l'administration, dans les salles d'attente, devant les hall, dans le bus, non plus d'ailleurs avec avec les gens qui vous rendent des services comme chauffeur Uber, livreur Deliveroo mais ce n'est pas le sujet ici,
-mais uniquement dans les cafés, les bars et chez vous, ainsi qu'avec les supérieurs et équipes communicantes de vos vrais "serviteurs" (chauffeur de taxi, cycliste Uber, etc.).
+Pour faire une comparaison, c'est comme si dans la vie réelle, vous ne pouviez pas discuter avec d'autres gens dans la rue, dans les magasins, ni dans les couloirs de l'administration, dans les salles d'attente, devant les hall, dans le bus, etc., mais uniquement dans des lieux définis, comme des cafés ou des bars. 
